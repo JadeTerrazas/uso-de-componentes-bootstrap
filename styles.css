@@ -1,0 +1,17 @@
+.container 
+{
+    text-align: center;
+    color: crimson;
+}
+
+body
+{
+    background-color: rgb(250, 236, 239);
+    color: crimson;
+}
+
+.btn
+{
+   background-color: pink;
+   border: none;
+}
